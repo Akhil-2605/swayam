@@ -1,0 +1,12 @@
+[
+    {
+        "username": "akhil",
+        "email": "akhilcheepuripalli@gmail.com",
+        "phone": "9705363442",
+        "aadhar": "608684532612",
+        "address": "14-153 madhurawada visakhapatnam 530048",
+        "password": "2230e5d8ab4ae4eacd5db9abf2f94dc5e3b9665aec17ea27c53f2e244ec77f35",
+        "qr_code_path": "qr_codes\\akhil_qr.png",
+        "credits": 50
+    }
+]

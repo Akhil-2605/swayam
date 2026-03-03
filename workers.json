@@ -1,0 +1,42 @@
+[
+    {
+        "username": "worker_alpha",
+        "password": "d07a2d189c2538c5e3304412d280ba5f3d40c8bd1ebcfe93d1da438386dce845",
+        "route_id": "R82",
+        "assigned_area": "Sector B",
+        "status": "Ready",
+        "current_credits": 0
+    },
+    {
+        "username": "worker_bravo",
+        "password": "857cd03d275452c0c8d848668a489ab6e84a8be26972d8e336592dae42f6635f",
+        "route_id": "R80",
+        "assigned_area": "Sector D",
+        "status": "Ready",
+        "current_credits": 0
+    },
+    {
+        "username": "worker_charlie",
+        "password": "9f2b79a920a72edf4964384a46856444fd9c670d02a683e68e747861b271d4b1",
+        "route_id": "R59",
+        "assigned_area": "Sector D",
+        "status": "Ready",
+        "current_credits": 0
+    },
+    {
+        "username": "worker_delta",
+        "password": "eeb3c727922c3b71d1869dc1f2f3bda0e6311dbf0afa5797766ebf29b040b8e2",
+        "route_id": "R99",
+        "assigned_area": "Sector C",
+        "status": "Ready",
+        "current_credits": 0
+    },
+    {
+        "username": "worker_echo",
+        "password": "0e0ba5282cc83219a6d005d0f84fe5057e787aadcd763cc52e5a4ef0422e52ae",
+        "route_id": "R64",
+        "assigned_area": "Sector B",
+        "status": "Ready",
+        "current_credits": 0
+    }
+]
